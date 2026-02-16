@@ -1,0 +1,3 @@
+Requirement already satisfied: reportlab in c:\users\shaip-ic\desktop\ai project\venv\lib\site-packages (4.4.9)
+Requirement already satisfied: pillow>=9.0.0 in c:\users\shaip-ic\desktop\ai project\venv\lib\site-packages (from reportlab) (11.3.0)
+Requirement already satisfied: charset-normalizer in c:\users\shaip-ic\desktop\ai project\venv\lib\site-packages (from reportlab) (3.4.4)
